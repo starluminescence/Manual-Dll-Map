@@ -1,0 +1,5 @@
+EXPORTS
+HookProc
+TestFunction
+GetInjectedProcessId
+Cleanup
